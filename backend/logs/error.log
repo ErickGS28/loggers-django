@@ -1,0 +1,5 @@
+2026-03-11 15:05:06 | ERROR    | backend.urls: (function: test_logger, line: 27) - This is an error message
+2026-03-11 15:09:26 | ERROR    | backend.urls: (function: test_logger, line: 27) - This is an error message
+2026-03-11 15:09:26 | CRITICAL | backend.urls: (function: test_logger, line: 28) - This is a critical message
+2026-03-11 15:10:51 | ERROR    | backend.urls: (function: test_logger, line: 27) - This is an error message
+2026-03-11 15:10:51 | CRITICAL | backend.urls: (function: test_logger, line: 28) - This is a critical message

@@ -1,0 +1,17 @@
+2026-03-11 15:06:16 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:06:25 | INFO     | logging: (function: callHandlers, line: 1736) - C:\Users\eeeri\OneDrive\Escritorio\SegInformatica\clase_logger\backend\backend\urls.py changed, reloading.
+2026-03-11 15:06:26 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:06:30 | INFO     | logging: (function: callHandlers, line: 1736) - C:\Users\eeeri\OneDrive\Escritorio\SegInformatica\clase_logger\backend\backend\settings.py changed, reloading.
+2026-03-11 15:06:31 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:07:25 | INFO     | logging: (function: callHandlers, line: 1736) - C:\Users\eeeri\OneDrive\Escritorio\SegInformatica\clase_logger\backend\backend\settings.py changed, reloading.
+2026-03-11 15:07:27 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:08:36 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:09:04 | INFO     | logging: (function: callHandlers, line: 1736) - C:\Users\eeeri\OneDrive\Escritorio\SegInformatica\clase_logger\backend\backend\urls.py changed, reloading.
+2026-03-11 15:09:05 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:09:20 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:09:26 | INFO     | backend.urls: (function: test_logger, line: 25) - This is an info message
+2026-03-11 15:09:26 | INFO     | logging: (function: callHandlers, line: 1736) - "GET /test-logger/ HTTP/1.1" 200 36
+2026-03-11 15:10:35 | INFO     | logging: (function: callHandlers, line: 1736) - C:\Users\eeeri\OneDrive\Escritorio\SegInformatica\clase_logger\backend\backend\settings.py changed, reloading.
+2026-03-11 15:10:36 | INFO     | logging: (function: callHandlers, line: 1736) - Watching for file changes with StatReloader
+2026-03-11 15:10:51 | INFO     | backend.urls: (function: test_logger, line: 25) - This is an info message
+2026-03-11 15:10:51 | INFO     | logging: (function: callHandlers, line: 1736) - "GET /test-logger/ HTTP/1.1" 200 36
